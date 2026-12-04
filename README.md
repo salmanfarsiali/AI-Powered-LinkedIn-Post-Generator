@@ -40,7 +40,7 @@ Based on the classification, the system selects the appropriate writing agent an
 ```text
 AI-Powered-LinkedIn-Post-Generator/
 │
-├── Module_21_LinkedIn_Post_Generator.ipynb
+├── AI_Powered_LinkedIn_Post_Generator.ipynb
 ├── README.md
 ├── requirements.txt
 ├── .env.example
@@ -178,6 +178,3 @@ This project helped me understand how multiple AI agents can work together to so
 By combining a Router Agent with specialized writing agents, I created a simple workflow that can classify topics and generate LinkedIn posts in different languages.
 
 It was a valuable hands-on experience with LangChain, prompt engineering, structured output, and conditional routing. I'm looking forward to improving this project and exploring more possibilities in AI agent development.
-
-
-*Developed as part of Module 21 – AI Agent Development.*
