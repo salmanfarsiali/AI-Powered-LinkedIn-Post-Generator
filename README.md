@@ -45,7 +45,7 @@ AI-Powered-LinkedIn-Post-Generator/
 ├── requirements.txt
 ├── .env.example
 ├── .gitignore
-└── demo_video_script.md
+└── demo_video.md
 ```
 
 ## Workflow Diagram
